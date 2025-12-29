@@ -1,0 +1,733 @@
+{
+  "title": "Đề 1 – Triết học Mác–Lênin",
+  "shuffle": true,
+  "timeLimit": 3000,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single",
+      "text": "Hạt nhân chủ yếu của thế giới quan là gì? (Chương I)",
+      "choices": [
+        "Các quan điểm chính trị – xã hội",
+        "Các quan điểm kinh tế",
+        "Các quan điểm triết học",
+        "Các quan điểm mỹ học"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "q2",
+      "type": "single",
+      "text": "Triết học ra đời ở đâu? (Chương I)",
+      "choices": [
+        "Chỉ ở phương Đông",
+        "Chỉ ở phương Tây",
+        "Ở cả phương Đông và phương Tây",
+        "Chỉ ở các nước phát triển"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "q3",
+      "type": "single",
+      "text": "Nguồn gốc nhận thức của triết học là gì? (Chương I)",
+      "choices": [
+        "Tri thức khoa học cụ thể",
+        "Tư duy con người đạt trình độ khái quát, trừu tượng",
+        "Vốn hiểu biết rời rạc",
+        "Tư duy khái quát, trừu tượng dựa trên tri thức đã tích lũy"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "q4",
+      "type": "single",
+      "text": "Nguồn gốc xã hội của triết học là gì? (Chương I)",
+      "choices": [
+        "Chế độ tư hữu",
+        "Phân công lao động xã hội",
+        "Sự xuất hiện lao động trí óc",
+        "Chế độ tư hữu, phân công lao động và lao động trí óc"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "q5",
+      "type": "single",
+      "text": "Chức năng cơ bản của triết học là gì? (Chương I)",
+      "choices": [
+        "Giải thích thế giới",
+        "Thế giới quan",
+        "Phương pháp luận",
+        "Thế giới quan và phương pháp luận"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "q6",
+      "type": "single",
+      "text": "Vấn đề cơ bản của triết học là gì? (Chương I)",
+      "choices": [
+        "Quan hệ giữa vật chất và ý thức",
+        "Quan hệ giữa cái chung và cái riêng",
+        "Quan hệ giữa lực lượng sản xuất và quan hệ sản xuất",
+        "Quan hệ giữa tồn tại xã hội và ý thức xã hội"
+      ],
+      "answer": 0
+    },
+
+    {
+      "id": "q7",
+      "type": "single",
+      "text": "Theo triết học Mác–Lênin, vật chất là gì? (Chương II)",
+      "choices": [
+        "Toàn bộ thế giới",
+        "Thực tại khách quan tồn tại độc lập với ý thức",
+        "Những gì con người nhận thức được",
+        "Những vật thể cụ thể"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "q8",
+      "type": "single",
+      "text": "Thuộc tính chung nhất của vật chất là gì? (Chương II)",
+      "choices": [
+        "Khối lượng",
+        "Tự vận động",
+        "Tồn tại khách quan không lệ thuộc vào ý thức",
+        "Có thể nhận thức được"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "q9",
+      "type": "single",
+      "text": "Nguồn gốc xã hội trực tiếp và quan trọng nhất của ý thức là gì? (Chương II)",
+      "choices": [
+        "Lao động",
+        "Ngôn ngữ",
+        "Thực tiễn",
+        "Giáo dục"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "q10",
+      "type": "single",
+      "text": "Ngôn ngữ giữ vai trò gì đối với ý thức? (Chương II)",
+      "choices": [
+        "Nội dung của ý thức",
+        "Vỏ vật chất của ý thức",
+        "Nội dung trung tâm của ý thức",
+        "Sản phẩm của ý thức"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "q11",
+      "type": "single",
+      "text": "Nguồn gốc của sự vận động và phát triển của sự vật là gì? (Chương II)",
+      "choices": [
+        "Tác động bên ngoài",
+        "Mâu thuẫn biện chứng",
+        "Ý chí con người",
+        "Ngẫu nhiên"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "q12",
+      "type": "single",
+      "text": "Phủ định biện chứng được hiểu như thế nào? (Chương II)",
+      "choices": [
+        "Xóa bỏ hoàn toàn cái cũ",
+        "Kế thừa và phát triển cái cũ",
+        "Phủ định sạch trơn",
+        "Bảo thủ cái cũ"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "q13",
+      "type": "single",
+      "text": "Trong quy luật lượng – chất, độ là gì? (Chương II)",
+      "choices": [
+        "Thời điểm thay đổi chất",
+        "Khoảng giới hạn lượng chưa làm thay đổi chất",
+        "Bước nhảy",
+        "Điểm nút"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "q14",
+      "type": "single",
+      "text": "Mâu thuẫn chủ yếu là gì? (Chương II)",
+      "choices": [
+        "Mâu thuẫn tồn tại lâu dài nhất",
+        "Mâu thuẫn chi phối các mâu thuẫn khác trong giai đoạn nhất định",
+        "Mâu thuẫn đối kháng",
+        "Mâu thuẫn thứ yếu"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "q15",
+      "type": "single",
+      "text": "Theo chủ nghĩa duy vật biện chứng, sự thống nhất của các mặt đối lập thể hiện ở đâu? (Chương II)",
+      "choices": [
+        "Sự cùng tồn tại và nương tựa lẫn nhau",
+        "Sự giống nhau hoàn toàn",
+        "Sự phủ định lẫn nhau",
+        "Sự ngẫu nhiên"
+      ],
+      "answer": 0
+    },
+
+    {
+      "id": "q16",
+      "type": "single",
+      "text": "Cơ sở hạ tầng của xã hội là gì? (Chương III)",
+      "choices": [
+        "Toàn bộ quan hệ xã hội",
+        "Toàn bộ quan hệ sản xuất hợp thành",
+        "Kiến trúc thượng tầng",
+        "Quan hệ chính trị"
+      ],
+      "answer": 1
+    },
+    {
+      "id": "q17",
+      "type": "single",
+      "text": "Kiến trúc thượng tầng bao gồm những yếu tố nào? (Chương III)",
+      "choices": [
+        "Chính trị và pháp luật",
+        "Ý thức xã hội",
+        "Nhà nước và thiết chế xã hội",
+        "Nhà nước, pháp luật, chính trị và tư tưởng xã hội"
+      ],
+      "answer": 3
+    },
+    {
+      "id": "q18",
+      "type": "single",
+      "text": "Nguồn gốc sâu xa của sự xuất hiện giai cấp là gì? (Chương III)",
+      "choices": [
+        "Chế độ tư hữu",
+        "Phân hóa giàu nghèo",
+        "Sự phát triển của lực lượng sản xuất",
+        "Đấu tranh giai cấp"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "q19",
+      "type": "single",
+      "text": "Đỉnh cao của đấu tranh giai cấp là gì? (Chương III)",
+      "choices": [
+        "Cải cách",
+        "Đảo chính",
+        "Cách mạng xã hội",
+        "Tiến hóa xã hội"
+      ],
+      "answer": 2
+    },
+    {
+      "id": "q20",
+      "type": "single",
+      "text": "Bản chất của nhà nước theo triết học Mác–Lênin là gì? (Chương III)",
+      "choices": [
+        "Tổ chức quyền lực của toàn dân",
+        "Công cụ thống trị của giai cấp thống trị",
+        "Thiết chế trung lập",
+        "Công cụ quản lý xã hội"
+      ],
+      "answer": 1
+    }
+,
+{
+  "id": "q21",
+  "type": "single",
+  "text": "Theo chủ nghĩa duy vật biện chứng, vận động là gì? (Chương II)",
+  "choices": [
+    "Sự thay đổi vị trí trong không gian",
+    "Mọi sự biến đổi nói chung",
+    "Sự dịch chuyển cơ học",
+    "Sự thay đổi có ý thức"
+  ],
+  "answer": 1
+},
+{
+  "id": "q22",
+  "type": "single",
+  "text": "Hình thức vận động cao nhất của vật chất là gì? (Chương II)",
+  "choices": [
+    "Vận động cơ học",
+    "Vận động vật lý",
+    "Vận động sinh học",
+    "Vận động xã hội"
+  ],
+  "answer": 3
+},
+{
+  "id": "q23",
+  "type": "single",
+  "text": "Không gian và thời gian theo triết học Mác–Lênin là gì? (Chương II)",
+  "choices": [
+    "Sản phẩm của ý thức con người",
+    "Hình thức tồn tại của vật chất",
+    "Thuộc tính của tư duy",
+    "Phạm trù siêu hình"
+  ],
+  "answer": 1
+},
+{
+  "id": "q24",
+  "type": "single",
+  "text": "Theo phép biện chứng duy vật, nguyên nhân của sự phát triển là gì? (Chương II)",
+  "choices": [
+    "Tác động bên ngoài",
+    "Ý chí con người",
+    "Mâu thuẫn nội tại của sự vật",
+    "Ngẫu nhiên"
+  ],
+  "answer": 2
+},
+{
+  "id": "q25",
+  "type": "single",
+  "text": "Bước nhảy trong quy luật lượng – chất là gì? (Chương II)",
+  "choices": [
+    "Sự thay đổi dần dần",
+    "Sự thay đổi về lượng",
+    "Sự thay đổi căn bản về chất",
+    "Sự thay đổi ngẫu nhiên"
+  ],
+  "answer": 2
+},
+{
+  "id": "q26",
+  "type": "single",
+  "text": "Phủ định biện chứng khác phủ định siêu hình ở điểm nào? (Chương II)",
+  "choices": [
+    "Có tính kế thừa",
+    "Có tính chủ quan",
+    "Xóa bỏ hoàn toàn cái cũ",
+    "Không có sự phát triển"
+  ],
+  "answer": 0
+},
+{
+  "id": "q27",
+  "type": "single",
+  "text": "Mối liên hệ phổ biến của sự vật mang tính chất gì? (Chương II)",
+  "choices": [
+    "Ngẫu nhiên",
+    "Chủ quan",
+    "Khách quan và phổ biến",
+    "Tạm thời"
+  ],
+  "answer": 2
+},
+{
+  "id": "q28",
+  "type": "single",
+  "text": "Theo phép biện chứng duy vật, cái chung tồn tại như thế nào? (Chương II)",
+  "choices": [
+    "Tồn tại độc lập ngoài cái riêng",
+    "Không tồn tại trong hiện thực",
+    "Tồn tại trong cái riêng",
+    "Chỉ tồn tại trong tư duy"
+  ],
+  "answer": 2
+},
+{
+  "id": "q29",
+  "type": "single",
+  "text": "Thực tiễn giữ vai trò gì đối với nhận thức? (Chương II)",
+  "choices": [
+    "Nguồn gốc của nhận thức",
+    "Động lực của nhận thức",
+    "Mục đích của nhận thức",
+    "Tiêu chuẩn kiểm tra chân lý"
+  ],
+  "answer": 3
+},
+{
+  "id": "q30",
+  "type": "single",
+  "text": "Chân lý theo quan điểm của triết học Mác–Lênin là gì? (Chương II)",
+  "choices": [
+    "Nhận thức đúng đắn, phù hợp với hiện thực khách quan",
+    "Ý kiến được nhiều người thừa nhận",
+    "Nhận thức mang tính chủ quan",
+    "Tri thức kinh nghiệm"
+  ],
+  "answer": 0
+},
+
+{
+  "id": "q31",
+  "type": "single",
+  "text": "Tồn tại xã hội là gì? (Chương III)",
+  "choices": [
+    "Toàn bộ đời sống tinh thần của xã hội",
+    "Phương thức sản xuất vật chất và điều kiện sinh hoạt vật chất",
+    "Hệ tư tưởng xã hội",
+    "Ý thức xã hội"
+  ],
+  "answer": 1
+},
+{
+  "id": "q32",
+  "type": "single",
+  "text": "Ý thức xã hội là gì? (Chương III)",
+  "choices": [
+    "Toàn bộ tư tưởng, quan điểm xã hội",
+    "Toàn bộ đời sống vật chất xã hội",
+    "Phương thức sản xuất",
+    "Cơ sở hạ tầng"
+  ],
+  "answer": 0
+},
+{
+  "id": "q33",
+  "type": "single",
+  "text": "Vai trò quyết định đối với sự phát triển xã hội là yếu tố nào? (Chương III)",
+  "choices": [
+    "Ý thức xã hội",
+    "Tồn tại xã hội",
+    "Nhà nước",
+    "Giai cấp"
+  ],
+  "answer": 1
+},
+{
+  "id": "q34",
+  "type": "single",
+  "text": "Quan hệ sản xuất bao gồm những mặt nào? (Chương III)",
+  "choices": [
+    "Quan hệ sở hữu, quản lý và phân phối",
+    "Quan hệ kỹ thuật",
+    "Quan hệ trao đổi",
+    "Quan hệ tiêu dùng"
+  ],
+  "answer": 0
+},
+{
+  "id": "q35",
+  "type": "single",
+  "text": "Lực lượng sản xuất bao gồm những yếu tố nào? (Chương III)",
+  "choices": [
+    "Người lao động và tư liệu sản xuất",
+    "Quan hệ sở hữu",
+    "Quan hệ phân phối",
+    "Nhà nước và pháp luật"
+  ],
+  "answer": 0
+},
+{
+  "id": "q36",
+  "type": "single",
+  "text": "Mâu thuẫn cơ bản của phương thức sản xuất là mâu thuẫn giữa gì với gì? (Chương III)",
+  "choices": [
+    "Các giai cấp",
+    "Lực lượng sản xuất và quan hệ sản xuất",
+    "Nhà nước và nhân dân",
+    "Cơ sở hạ tầng và kiến trúc thượng tầng"
+  ],
+  "answer": 1
+},
+{
+  "id": "q37",
+  "type": "single",
+  "text": "Hình thái kinh tế – xã hội là gì? (Chương III)",
+  "choices": [
+    "Một giai đoạn lịch sử nhất định của xã hội",
+    "Một chế độ chính trị",
+    "Một nhà nước cụ thể",
+    "Một hệ tư tưởng"
+  ],
+  "answer": 0
+},
+{
+  "id": "q38",
+  "type": "single",
+  "text": "Động lực trực tiếp của sự phát triển xã hội là gì? (Chương III)",
+  "choices": [
+    "Đấu tranh giai cấp",
+    "Ý thức xã hội",
+    "Nhà nước",
+    "Tôn giáo"
+  ],
+  "answer": 0
+},
+{
+  "id": "q39",
+  "type": "single",
+  "text": "Cách mạng xã hội là gì? (Chương III)",
+  "choices": [
+    "Sự thay đổi dần dần",
+    "Sự thay đổi căn bản hình thái kinh tế – xã hội",
+    "Sự cải cách chính trị",
+    "Sự tiến hóa tự nhiên"
+  ],
+  "answer": 1
+},
+{
+  "id": "q40",
+  "type": "single",
+  "text": "Quần chúng nhân dân là gì? (Chương III)",
+  "choices": [
+    "Toàn bộ dân cư",
+    "Bộ phận đông đảo nhân dân có lợi ích gắn với tiến bộ xã hội",
+    "Giai cấp công nhân",
+    "Tầng lớp trí thức"
+  ],
+  "answer": 1
+}
+,
+{
+  "id": "q41",
+  "type": "single",
+  "text": "Vai trò của quần chúng nhân dân trong lịch sử theo triết học Mác–Lênin là gì? (Chương III)",
+  "choices": [
+    "Lực lượng sáng tạo ra lịch sử",
+    "Lực lượng bị chi phối hoàn toàn",
+    "Lực lượng thụ động",
+    "Lực lượng phụ thuộc vào cá nhân"
+  ],
+  "answer": 0
+},
+{
+  "id": "q42",
+  "type": "single",
+  "text": "Vai trò của cá nhân trong lịch sử được thể hiện ở điểm nào? (Chương III)",
+  "choices": [
+    "Quyết định toàn bộ tiến trình lịch sử",
+    "Không có vai trò gì",
+    "Có ảnh hưởng nhất định trong những điều kiện lịch sử nhất định",
+    "Luôn đứng trên quần chúng"
+  ],
+  "answer": 2
+},
+{
+  "id": "q43",
+  "type": "single",
+  "text": "Quan hệ giữa quần chúng nhân dân và cá nhân trong lịch sử là gì? (Chương III)",
+  "choices": [
+    "Đối lập hoàn toàn",
+    "Quần chúng quyết định, cá nhân có vai trò quan trọng",
+    "Cá nhân quyết định, quần chúng phụ thuộc",
+    "Không liên quan"
+  ],
+  "answer": 1
+},
+{
+  "id": "q44",
+  "type": "single",
+  "text": "Ý thức xã hội thường lạc hậu hơn tồn tại xã hội do nguyên nhân nào? (Chương III)",
+  "choices": [
+    "Tồn tại xã hội thay đổi chậm",
+    "Ý thức xã hội có tính độc lập tương đối",
+    "Ý thức xã hội không phản ánh hiện thực",
+    "Do yếu tố sinh học"
+  ],
+  "answer": 1
+},
+{
+  "id": "q45",
+  "type": "single",
+  "text": "Ý thức xã hội có thể vượt trước tồn tại xã hội trong trường hợp nào? (Chương III)",
+  "choices": [
+    "Khi phản ánh đúng xu hướng phát triển của hiện thực",
+    "Khi tách rời hiện thực",
+    "Khi mang tính chủ quan",
+    "Khi bị áp đặt"
+  ],
+  "answer": 0
+},
+{
+  "id": "q46",
+  "type": "single",
+  "text": "Hình thái ý thức xã hội nào giữ vai trò trung tâm trong kiến trúc thượng tầng? (Chương III)",
+  "choices": [
+    "Ý thức pháp quyền",
+    "Ý thức chính trị",
+    "Ý thức đạo đức",
+    "Ý thức tôn giáo"
+  ],
+  "answer": 1
+},
+{
+  "id": "q47",
+  "type": "single",
+  "text": "Cơ sở kinh tế của xã hội là gì? (Chương III)",
+  "choices": [
+    "Lực lượng sản xuất",
+    "Quan hệ sản xuất hợp thành",
+    "Phương thức sản xuất",
+    "Tồn tại xã hội"
+  ],
+  "answer": 1
+},
+{
+  "id": "q48",
+  "type": "single",
+  "text": "Sự phù hợp giữa quan hệ sản xuất và lực lượng sản xuất có ý nghĩa gì? (Chương III)",
+  "choices": [
+    "Thúc đẩy sự phát triển xã hội",
+    "Kìm hãm sự phát triển",
+    "Không ảnh hưởng gì",
+    "Chỉ ảnh hưởng chính trị"
+  ],
+  "answer": 0
+},
+{
+  "id": "q49",
+  "type": "single",
+  "text": "Khi quan hệ sản xuất trở nên lỗi thời so với lực lượng sản xuất sẽ dẫn đến điều gì? (Chương III)",
+  "choices": [
+    "Ổn định xã hội",
+    "Cải cách nhỏ",
+    "Cách mạng xã hội",
+    "Không có thay đổi"
+  ],
+  "answer": 2
+},
+{
+  "id": "q50",
+  "type": "single",
+  "text": "Phương thức sản xuất là sự thống nhất giữa những yếu tố nào? (Chương III)",
+  "choices": [
+    "Lực lượng sản xuất và quan hệ sản xuất",
+    "Cơ sở hạ tầng và kiến trúc thượng tầng",
+    "Tồn tại xã hội và ý thức xã hội",
+    "Nhà nước và giai cấp"
+  ],
+  "answer": 0
+},
+{
+  "id": "q51",
+  "type": "single",
+  "text": "Sự phát triển của xã hội loài người diễn ra theo con đường nào? (Chương III)",
+  "choices": [
+    "Tuần hoàn khép kín",
+    "Ngẫu nhiên",
+    "Lịch sử – tự nhiên",
+    "Chủ quan"
+  ],
+  "answer": 2
+},
+{
+  "id": "q52",
+  "type": "single",
+  "text": "Tiêu chuẩn căn bản để phân biệt các hình thái kinh tế – xã hội là gì? (Chương III)",
+  "choices": [
+    "Trình độ khoa học",
+    "Phương thức sản xuất",
+    "Chế độ chính trị",
+    "Ý thức xã hội"
+  ],
+  "answer": 1
+},
+{
+  "id": "q53",
+  "type": "single",
+  "text": "Nhà nước ra đời khi nào? (Chương III)",
+  "choices": [
+    "Khi xã hội có giai cấp và đấu tranh giai cấp",
+    "Khi xuất hiện tư hữu",
+    "Khi xã hội phân chia giai cấp đối kháng",
+    "Khi xuất hiện văn minh"
+  ],
+  "answer": 2
+},
+{
+  "id": "q54",
+  "type": "single",
+  "text": "Bản chất giai cấp của nhà nước thể hiện ở điểm nào? (Chương III)",
+  "choices": [
+    "Bảo vệ lợi ích toàn xã hội",
+    "Công cụ thống trị của giai cấp thống trị",
+    "Thiết chế trung lập",
+    "Cơ quan hành chính"
+  ],
+  "answer": 1
+},
+{
+  "id": "q55",
+  "type": "single",
+  "text": "Chức năng đối nội của nhà nước là gì? (Chương III)",
+  "choices": [
+    "Đàn áp giai cấp đối kháng trong nước",
+    "Quan hệ ngoại giao",
+    "Chiến tranh xâm lược",
+    "Bảo vệ biên giới"
+  ],
+  "answer": 0
+},
+{
+  "id": "q56",
+  "type": "single",
+  "text": "Chức năng đối ngoại của nhà nước là gì? (Chương III)",
+  "choices": [
+    "Quản lý kinh tế",
+    "Tổ chức sản xuất",
+    "Bảo vệ lợi ích quốc gia trong quan hệ quốc tế",
+    "Giáo dục tư tưởng"
+  ],
+  "answer": 2
+},
+{
+  "id": "q57",
+  "type": "single",
+  "text": "Dân chủ theo quan điểm Mác–Lênin là gì? (Chương III)",
+  "choices": [
+    "Hình thức nhà nước",
+    "Quyền lực của thiểu số",
+    "Quyền lực thuộc về nhân dân",
+    "Chế độ trung lập"
+  ],
+  "answer": 2
+},
+{
+  "id": "q58",
+  "type": "single",
+  "text": "Nhà nước xã hội chủ nghĩa khác các nhà nước trước đó ở điểm nào? (Chương III)",
+  "choices": [
+    "Không còn giai cấp",
+    "Bảo vệ lợi ích của giai cấp công nhân và nhân dân lao động",
+    "Không cần pháp luật",
+    "Không có quyền lực"
+  ],
+  "answer": 1
+},
+{
+  "id": "q59",
+  "type": "single",
+  "text": "Xu hướng phát triển tất yếu của nhà nước xã hội chủ nghĩa là gì? (Chương III)",
+  "choices": [
+    "Mạnh lên vô hạn",
+    "Tự tiêu vong",
+    "Bảo thủ",
+    "Trung lập hóa"
+  ],
+  "answer": 1
+},
+{
+  "id": "q60",
+  "type": "single",
+  "text": "Mục tiêu cao nhất của chủ nghĩa xã hội theo quan điểm Mác–Lênin là gì? (Chương III)",
+  "choices": [
+    "Phát triển kinh tế",
+    "Xây dựng nhà nước mạnh",
+    "Giải phóng con người toàn diện",
+    "Ổn định chính trị"
+  ],
+  "answer": 2
+}
+
+  ]
+}
